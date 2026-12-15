@@ -1,3 +1,6 @@
+# Copyright (c) 2024 GuyKh
+#
+# See LICENSE for license details.
 """Air Sviva Coordinator."""
 
 from __future__ import annotations

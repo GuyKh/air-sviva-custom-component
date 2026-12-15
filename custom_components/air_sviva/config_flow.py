@@ -1,3 +1,6 @@
+# Copyright (c) 2024 GuyKh
+#
+# See LICENSE for license details.
 """Config flow for Air Sviva integration."""
 
 from __future__ import annotations

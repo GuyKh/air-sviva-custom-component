@@ -1,3 +1,6 @@
+# Copyright (c) 2024 GuyKh
+#
+# See LICENSE for license details.
 """Sensor platform for Air Sviva."""
 
 from __future__ import annotations

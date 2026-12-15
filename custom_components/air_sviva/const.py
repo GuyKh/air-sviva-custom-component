@@ -1,3 +1,6 @@
+# Copyright (c) 2024 GuyKh
+#
+# See LICENSE for license details.
 """Constants for air_sviva."""
 
 from datetime import timedelta
