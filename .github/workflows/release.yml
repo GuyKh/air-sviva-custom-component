@@ -60,6 +60,6 @@ jobs:
                   zip air-sviva-custom-component.zip -r ./
 
             - name: "Upload the ZIP file to the release"
-              uses: softprops/action-gh-release@v3.0.6
+              uses: softprops/action-gh-release@v3
               with:
                   files: "custom_components/air_sviva/air-sviva-custom-component.zip"
