@@ -42,9 +42,22 @@ jobs:
 
       - name: "Prepare release package"
         shell: "bash"
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
           mkdir -p release
-          cp -r custom_components/air_sviva release/
+          cp -r custom_components/air_sviva/. release/
+          export VERSION="${RELEASE_TAG#v}"
+          python3 -c '
+          import json, os
+          p = "release/manifest.json"
+          with open(p, "r", encoding="utf-8") as f:
+              d = json.load(f)
+          d["version"] = os.environ["VERSION"]
+          with open(p, "w", encoding="utf-8") as f:
+              json.dump(d, f, indent=2)
+              f.write("\n")
+          '
 
       - name: "Create ZIP archive"
         shell: "bash"
