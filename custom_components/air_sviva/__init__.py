@@ -30,10 +30,14 @@ from .const import (
 )
 from .coordinator import AirSvivaUpdateCoordinator
 from .data import AirSvivaData
+from .token_patch import apply as apply_token_patch
 
 if TYPE_CHECKING:
     from homeassistant.config_entries import ConfigEntry
     from homeassistant.core import HomeAssistant
+
+# The config flow imports this package too, so both get the fixed token flow.
+apply_token_patch()
 
 
 async def async_setup_entry(
